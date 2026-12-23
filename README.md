@@ -2,6 +2,10 @@
 
 # FletchApps
 
+[![Ouvrir le portail](https://img.shields.io/badge/GitHub%20Pages-Ouvrir%20le%20portail-d1a13d?logo=github)](https://mrfanghodev.github.io/fletchapps/)
+
+**[Ouvrir le portail](https://mrfanghodev.github.io/fletchapps/) / [Open the portal](https://mrfanghodev.github.io/fletchapps/)**
+
 Portail qui présente et relie les projets Fletch : FletchScore,
 FletchTime, FletchLog, FletchGames et FletchStock.
 
