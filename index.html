@@ -6,6 +6,13 @@
 <title>FletchApps — Outils de compétition tir à l'arc</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="theme.css">
+<script>
+  // Dès le <head> : évite un flash de l'autre thème au chargement.
+  try{
+    const memorise = localStorage.getItem('fletchapps_theme');
+    if(memorise === 'light' || memorise === 'dark') document.documentElement.setAttribute('data-theme', memorise);
+  }catch(e){ /* stockage refusé : thème système */ }
+</script>
 <style>
   /* Page-specific rules for the FletchApps hub, built on theme.css tokens.
      Loaded after theme.css so these can override/extend it per the
@@ -26,7 +33,7 @@
   .nav-controls{ display:flex; gap:0.5rem; }
 
   /* ---------- hero ---------- */
-  .hero{ text-align:center; padding:56px 0 36px; }
+  .hero{ text-align:center; padding:56px 1rem 36px; }
   .hero img.mark{ width:186px; height:auto; margin:0 auto 20px; display:block; }
   .hero h1{
     display:block; font-size:2.25rem; font-weight:700; letter-spacing:-0.01em; margin:0 0 8px;
@@ -40,7 +47,7 @@
   }
 
   /* ---------- about ---------- */
-  .about{ padding:8px 0 44px; text-align:center; }
+  .about{ padding:8px 1rem 44px; text-align:center; }
   .about .lede{ max-width:620px; margin:0 auto 22px; font-size:15px; line-height:1.75; color:var(--text-muted); }
   .pills{ display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
   .pill{
@@ -49,7 +56,7 @@
   }
 
   /* ---------- product cards ---------- */
-  .products{ padding:32px 0 80px; }
+  .products{ padding:32px 1rem 80px; }
   .grid{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
   @media (max-width:720px){ .grid{ grid-template-columns:1fr; } }
 
@@ -76,6 +83,7 @@
     padding:3px 8px; border-radius:999px;
     border:2px solid var(--bg); white-space:nowrap;
   }
+  .version-chip:empty{ display:none; } /* tant que GitHub n'a pas répondu */
 
   .status{
     display:inline-flex; align-items:center; gap:7px;
@@ -85,6 +93,7 @@
   .ring{ width:10px; height:10px; border-radius:50%; flex-shrink:0; }
   .ring.live{ background:var(--gold); }
   .ring.dev{ background:var(--blue); }
+  .ring.plan{ background:transparent; border:2px solid var(--text-muted); }
 
   .card h2{ font-size:23px; margin:18px 0 10px; color:var(--text); }
   .card p.desc{ color:var(--text-muted); font-size:14.5px; margin:0 0 18px; min-height:64px; }
@@ -146,8 +155,8 @@
 
 <section class="page about">
   <p class="lede">
-    <span data-lang="fr">FletchApps régroupe les outils numériques développés en solo pour les Archers Libres de Fontaine-le-Port : un chronomètre de compétition, une application de notation et un carnet de tir personnel, conçus pour les formats FFTL et IFAA. Le code est publié sur GitHub sous licence libre GNU GPLv3, et développé par itérations avec l'assistance d'une IA (Claude, Anthropic) en pair-programming — de l'architecture aux tests — le tout depuis un simple téléphone Android.</span>
-    <span data-lang="en">FletchApps brings together the tools built solo for Archers Libres de Fontaine-le-Port: a competition timer, a scoring application and a personal shooting log, designed for FFTL and IFAA formats. The code is published on GitHub under the free GNU GPLv3 license, and developed iteratively with AI pair-programming assistance (Claude, Anthropic) — from architecture to tests — all from an Android phone.</span>
+    <span data-lang="fr">FletchApps regroupe les outils numériques développés en solo pour les Archers Libres de Fontaine-le-Port : un chronomètre de compétition, une application de notation, un carnet de tir personnel et des mini-jeux d'entraînement, en attendant un inventaire du matériel de club. Le chronomètre et la notation sont conçus pour les formats FFTL et IFAA. Le code est publié sur GitHub sous licence libre GNU GPLv3, et développé par itérations avec l'assistance d'une IA (Claude, Anthropic) en pair-programming — de l'architecture aux tests — le tout depuis un simple téléphone Android.</span>
+    <span data-lang="en">FletchApps brings together the tools built solo for Archers Libres de Fontaine-le-Port: a competition timer, a scoring application, a personal shooting log and training mini-games, with a club equipment inventory planned. The timer and the scoring application are designed for FFTL and IFAA formats. The code is published on GitHub under the free GNU GPLv3 license, and developed iteratively with AI pair-programming assistance (Claude, Anthropic) — from architecture to tests — all from an Android phone.</span>
   </p>
   <div class="pills">
     <span class="pill">GNU GPLv3</span>
@@ -173,7 +182,7 @@
               <path fill-rule="evenodd" clip-rule="evenodd" d="m 42.979353,324.14969 c 0.918939,0.88502 1.334404,2.1706 1.107481,3.4259 l -3.459041,19.14363 c -0.37461,2.07348 -2.359123,3.45067 -4.432761,3.07603 -2.073259,-0.37469 -3.450748,-2.35928 -3.076138,-4.43276 l 1.21863,-6.74377 -35.08216889,36.41455 0.2549271,13.67806 c 0.018854,1.01161 -0.36472771,1.98951 -1.06699931,2.71807 l -14.9735089,15.5424 c -1.070618,1.11128 -2.705228,1.46839 -4.141601,0.90446 -1.436411,-0.56393 -2.391698,-1.93737 -2.420456,-3.48034 l -0.213281,-11.44352 -11.443525,0.21328 c -1.542816,0.0288 -2.951058,-0.87454 -3.568036,-2.28902 -0.616981,-1.41448 -0.321222,-3.06117 0.749395,-4.17245 l 14.973661,-15.54242 c 0.702042,-0.72855 1.664769,-1.14868 2.676453,-1.16754 l 13.6780283,-0.25493 35.0820907,-36.41462 -6.693831,1.469 c -2.057856,0.45165 -4.092309,-0.85063 -4.544304,-2.90871 -0.451612,-2.05809 0.850972,-4.09262 2.908829,-4.54427 l 19.00145,-4.16997 c 1.246115,-0.27346 2.546148,0.0939 3.464706,0.97894 z m -56.705772,53.36084 -4.469002,0.0833 -7.486831,7.77121 4.469003,-0.0833 z m -1.991773,13.06514 0.0833,4.46909 7.4868297,-7.77121 -0.083292,-4.46909 z" fill="#d1a13d"/>
             </g>
           </svg>
-          <span class="version-chip mono" id="ft-version">v0.3.0</span>
+          <span class="version-chip mono" id="ft-version"></span>
         </div>
         <span class="status" id="ft-status">
           <span class="ring live" id="ft-status-ring"></span>
@@ -194,8 +203,8 @@
         <li><span data-lang="fr">Interface GUI (customtkinter)</span><span data-lang="en">customtkinter GUI</span></li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchtime" target="_blank" rel="noopener" data-lang="fr">Voir le projet</a>
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchtime" target="_blank" rel="noopener" data-lang="en">View project</a>
+        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchtime" target="_blank" rel="noopener" data-lang="fr">Documentation</a>
+        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchtime" target="_blank" rel="noopener" data-lang="en">Documentation</a>
         <a class="btn-ghost" href="https://github.com/MrFanghoDev/fletchtime" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
@@ -227,14 +236,14 @@
               </g>
             </g>
           </svg>
-          <span class="version-chip mono" id="fs-version">v0.3</span>
+          <span class="version-chip mono" id="fs-version"></span>
         </div>
         <span class="status" id="fs-status">
-          <span class="ring dev" id="fs-status-ring"></span>
-          <span data-lang="fr" data-status="dev">En développement</span>
-          <span data-lang="en" data-status="dev">In development</span>
-          <span data-lang="fr" data-status="live" class="status-hidden">Déployé</span>
-          <span data-lang="en" data-status="live" class="status-hidden">Deployed</span>
+          <span class="ring live" id="fs-status-ring"></span>
+          <span data-lang="fr" data-status="live">Déployé</span>
+          <span data-lang="en" data-status="live">Deployed</span>
+          <span data-lang="fr" data-status="dev" class="status-hidden">En développement</span>
+          <span data-lang="en" data-status="dev" class="status-hidden">In development</span>
         </span>
       </div>
       <h2>FletchScore</h2>
@@ -248,8 +257,8 @@
         <li><span data-lang="fr">Rattachement sécurisé par token</span><span data-lang="en">Secure token-based attachment</span></li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchscore" target="_blank" rel="noopener" data-lang="fr">Voir le projet</a>
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchscore" target="_blank" rel="noopener" data-lang="en">View project</a>
+        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchscore" target="_blank" rel="noopener" data-lang="fr">Documentation</a>
+        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchscore" target="_blank" rel="noopener" data-lang="en">Documentation</a>
         <a class="btn-ghost" href="https://github.com/MrFanghoDev/fletchscore" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
@@ -274,7 +283,7 @@
             </g>
             <circle cx="65" cy="86.34" r="3.05" fill="#d1a13d"/>
           </svg>
-          <span class="version-chip mono" id="fl-version">v0.1.0</span>
+          <span class="version-chip mono" id="fl-version"></span>
         </div>
         <span class="status" id="fl-status">
           <span class="ring live" id="fl-status-ring"></span>
@@ -295,8 +304,8 @@
         <li><span data-lang="fr">100% local -- aucun serveur, aucun compte</span><span data-lang="en">100% local -- no server, no account</span></li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchlog" target="_blank" rel="noopener" data-lang="fr">Voir le projet</a>
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchlog" target="_blank" rel="noopener" data-lang="en">View project</a>
+        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchlog" target="_blank" rel="noopener" data-lang="fr">Ouvrir l'appli</a>
+        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchlog" target="_blank" rel="noopener" data-lang="en">Open the app</a>
         <a class="btn-ghost" href="https://github.com/MrFanghoDev/fletchlog" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
@@ -362,7 +371,7 @@
               </g>
             </g>
           </svg>
-          <span class="version-chip mono" id="fg-version">v0.1.0</span>
+          <span class="version-chip mono" id="fg-version"></span>
         </div>
         <span class="status" id="fg-status">
           <span class="ring live" id="fg-status-ring"></span>
@@ -374,17 +383,17 @@
       </div>
       <h2>FletchGames</h2>
       <p class="desc">
-        <span data-lang="fr">Mini-jeux d'entraînement au tir à l'arc, sur un moteur de score commun. En solo ou à plusieurs sur un seul téléphone, sans compte, sans serveur.</span>
-        <span data-lang="en">Archery training mini-games, built on a shared scoring engine. Solo or with friends passing a single phone around, no account, no server.</span>
+        <span data-lang="fr">Mini-jeux d'entraînement au tir à l'arc, sur un moteur de score commun. À plusieurs sur un seul téléphone, sans compte, sans serveur.</span>
+        <span data-lang="en">Archery training mini-games, built on a shared scoring engine. Played with friends passing a single phone around, no account, no server.</span>
       </p>
       <ul class="features">
-        <li><span data-lang="fr">Score classique, Killer, Bingo, Streak, Pari...</span><span data-lang="en">Classic score, Killer, Bingo, Streak, Wager...</span></li>
+        <li><span data-lang="fr">Pétanque, Triangle, Killer, Bingo, Streak, Suivez-moi</span><span data-lang="en">Bowls, Triangle, Killer, Bingo, Streak, Follow Me</span></li>
         <li><span data-lang="fr">Un seul moteur, plusieurs jeux interchangeables</span><span data-lang="en">One engine, several interchangeable games</span></li>
         <li><span data-lang="fr">100% local -- aucun serveur, aucun compte</span><span data-lang="en">100% local -- no server, no account</span></li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchgames" target="_blank" rel="noopener" data-lang="fr">Voir le projet</a>
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchgames" target="_blank" rel="noopener" data-lang="en">View project</a>
+        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchgames" target="_blank" rel="noopener" data-lang="fr">Ouvrir l'appli</a>
+        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchgames" target="_blank" rel="noopener" data-lang="en">Open the app</a>
         <a class="btn-ghost" href="https://github.com/MrFanghoDev/fletchgames" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
@@ -446,29 +455,29 @@
               </g>
             </g>
           </svg>
-          <span class="version-chip mono" id="fst-version">v0.1.0</span>
+          <span class="version-chip mono" id="fst-version"></span>
         </div>
         <span class="status" id="fst-status">
-          <span class="ring live" id="fst-status-ring"></span>
-          <span data-lang="fr" data-status="live">Déployé</span>
-          <span data-lang="en" data-status="live">Deployed</span>
-          <span data-lang="fr" data-status="dev" class="status-hidden">En développement</span>
-          <span data-lang="en" data-status="dev" class="status-hidden">In development</span>
+          <span class="ring plan" id="fst-status-ring"></span>
+          <span data-lang="fr" data-status="plan">Projet</span>
+          <span data-lang="en" data-status="plan">Planned</span>
+          <span data-lang="fr" data-status="live" class="status-hidden">Déployé</span>
+          <span data-lang="en" data-status="live" class="status-hidden">Deployed</span>
         </span>
       </div>
       <h2>FletchStock</h2>
       <p class="desc">
-        <span data-lang="fr">Gestion d'inventaire du matériel de club : blasons, buttes, arcs, flèches, carquois, protections. État, emplacement, disponibilité et historique des mouvements.</span>
-        <span data-lang="en">Club equipment inventory management: target faces, butts, bows, arrows, quivers, armguards. Condition, location, availability and movement history.</span>
+        <span data-lang="fr">Projet d'inventaire du matériel de club : blasons, buttes, arcs, flèches, carquois, protections. Rien à utiliser pour l'instant.</span>
+        <span data-lang="en">Planned club equipment inventory: target faces, butts, bows, arrows, quivers, armguards. Nothing to use yet.</span>
       </p>
       <ul class="features">
-        <li><span data-lang="fr">Prêts, retours, réparations tracés</span><span data-lang="en">Loans, returns, repairs tracked</span></li>
-        <li><span data-lang="fr">Vue desktop + consultation web pour les adhérents</span><span data-lang="en">Desktop view + web consultation for members</span></li>
-        <li><span data-lang="fr">Une seule base, partagée en réseau local</span><span data-lang="en">One shared database, local network</span></li>
+        <li><span data-lang="fr">Prévu : suivi des prêts, retours et réparations</span><span data-lang="en">Planned: tracking of loans, returns and repairs</span></li>
+        <li><span data-lang="fr">Prévu : appli sur ordinateur et consultation web pour les adhérents</span><span data-lang="en">Planned: desktop app and web view for members</span></li>
+        <li><span data-lang="fr">Prévu : une seule base, partagée en réseau local</span><span data-lang="en">Planned: one database, shared on the local network</span></li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchstock" target="_blank" rel="noopener" data-lang="fr">Voir le projet</a>
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchstock" target="_blank" rel="noopener" data-lang="en">View project</a>
+        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchstock" target="_blank" rel="noopener" data-lang="fr">Présentation</a>
+        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchstock" target="_blank" rel="noopener" data-lang="en">Overview</a>
         <a class="btn-ghost" href="https://github.com/MrFanghoDev/fletchstock" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
@@ -490,7 +499,18 @@
   // display:inline-flex), regardless of specificity -- so toggling display
   // here directly, instead of via a CSS class, is what actually makes this
   // reliable for every element, buttons included.
+  // Choix gardés d'une visite à l'autre, comme dans les applis. Une
+  // écriture refusée (navigation privée stricte...) n'est pas bloquante.
+  function memoriser(cle, valeur){
+    try{ localStorage.setItem(cle, valeur); }catch(e){ /* non gardé */ }
+  }
+  function relire(cle){
+    try{ return localStorage.getItem(cle); }catch(e){ return null; }
+  }
+
   function setLang(lang){
+    document.documentElement.lang = lang;
+    memoriser('fletchapps_lang', lang);
     document.querySelectorAll('[data-lang]').forEach(el=>{
       el.classList.toggle('lang-hidden', el.dataset.lang !== lang);
     });
@@ -503,15 +523,15 @@
       el.setAttribute('aria-label', lang === 'en' ? el.dataset.labelEn : el.dataset.labelFr);
     });
   }
-  setLang('fr');
+  setLang(relire('fletchapps_lang') === 'en' ? 'en' : 'fr');
 
   // Theme toggle: sets data-theme on <html>, matching the convention used
   // by FletchTime / FletchScore (theme.css reacts to that attribute).
   // "system" removes the attribute entirely so theme.css's own
-  // prefers-color-scheme fallback takes over. Not persisted across
-  // reloads on purpose -- kept simple and consistent with the rest of
-  // this page.
+  // prefers-color-scheme fallback takes over. Persisted, and applied
+  // early by the small script in <head>.
   function setTheme(theme){
+    memoriser('fletchapps_theme', theme);
     if(theme === 'system'){
       document.documentElement.removeAttribute('data-theme');
     }else{
@@ -521,17 +541,15 @@
       b.classList.toggle('active', b.dataset.setTheme === theme);
     });
   }
-  document.querySelectorAll('.theme-btn').forEach(function(b){
-    b.classList.toggle('active', b.dataset.setTheme === 'system');
-  });
+  const themeMemorise = relire('fletchapps_theme');
+  setTheme(['light', 'dark'].includes(themeMemorise) ? themeMemorise : 'system');
 
-  // Pull the latest published release tag straight from GitHub so the
-  // version badge and the "deployed / in development" status never
-  // drift from what's actually tagged on GitHub:
-  //  - a published release  -> deployed
-  //  - repo exists, no release yet (404) -> in development
-  //  - network error / API rate-limited -> leave the static fallback
-  //    already in the markup untouched, in either case
+  // La version vient de la dernière Release GitHub. Tant que GitHub n'a
+  // pas répondu, ou s'il ne répond pas (limite d'appels partagée par
+  // réseau, ex. le wifi du club), AUCUNE version n'est affichée : une
+  // version de secours écrite dans la page finit toujours périmée.
+  // Le statut écrit dans la page reste alors tel quel ; une première
+  // Release publiée le fait passer tout seul à "Déployé".
   function setStatus(prefix, status){
     document.querySelectorAll(`#${prefix}-status [data-status]`).forEach(el=>{
       el.classList.toggle('status-hidden', el.dataset.status !== status);
@@ -539,22 +557,18 @@
     const ring = document.getElementById(`${prefix}-status-ring`);
     ring.classList.toggle('live', status === 'live');
     ring.classList.toggle('dev', status === 'dev');
+    ring.classList.toggle('plan', status === 'plan');
   }
 
   async function loadStatusAndVersion(repo, prefix){
     try{
       const res = await fetch(`https://api.github.com/repos/MrFanghoDev/${repo}/releases/latest`);
-      if(res.status === 404){
-        setStatus(prefix, 'dev');
-        return;
-      }
-      if(!res.ok) return; // rate-limited or other error: keep static fallback
+      if(!res.ok) return; // pas de Release (404), limite atteinte...
       const data = await res.json();
-      if(data && data.tag_name){
-        document.getElementById(`${prefix}-version`).textContent = data.tag_name;
-      }
+      if(!data || !data.tag_name) return;
+      document.getElementById(`${prefix}-version`).textContent = data.tag_name;
       setStatus(prefix, 'live');
-    }catch(e){ /* keep static fallback */ }
+    }catch(e){ /* hors ligne : rien à afficher */ }
   }
   loadStatusAndVersion('fletchtime', 'ft');
   loadStatusAndVersion('fletchscore', 'fs');
