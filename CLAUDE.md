@@ -29,5 +29,12 @@ FletchStock.
 
 ## Erreurs déjà commises, à ne pas répéter
 
-*Rien de spécifique consigné pour l'instant -- section à tenir à jour au
-fil des sessions.*
+- **Pas de version de secours dans la page** (issue #10) : elles étaient
+  toutes périmées. La pastille reste vide tant que GitHub n'a pas répondu.
+- **Ne présenter que ce qui existe** : ce qui n'est pas codé s'écrit
+  « Prévu », avec le badge « Projet ». Relire les cartes à chaque release
+  d'une appli.
+- **`padding` raccourci sur une section `.page`** : garder les `1rem`
+  latéraux, sinon le texte touche les bords sur téléphone.
+- **Pousser sur `master` publie tout de suite** (GitHub Pages depuis la
+  branche, pas de release), contrairement à fletchlog/fletchgames.
