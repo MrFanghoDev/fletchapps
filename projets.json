@@ -1,0 +1,147 @@
+[
+  {
+    "id": "fletchtime",
+    "nom": "FletchTime",
+    "statut": "live",
+    "depot": "fletchtime",
+    "description": {
+      "fr": "Chronomètre de compétition pour les formats Indoor et Flint. Installé sur un seul PC, il affiche le temps sur tous les écrans du pas de tir.",
+      "en": "Competition timer for Indoor and Flint formats. Installed on a single PC, it shows the time on every screen along the shooting line."
+    },
+    "points": [
+      {
+        "fr": "Un écran par pas de tir : tablette, téléphone ou PC",
+        "en": "One screen per lane: tablet, phone or PC"
+      },
+      {
+        "fr": "Sons automatiques et télécommande à gros boutons",
+        "en": "Automatic sounds and a big-button remote control"
+      },
+      {
+        "fr": "Sans Internet, sur le WiFi de la salle",
+        "en": "No Internet needed, on the venue's WiFi"
+      }
+    ],
+    "bouton": {
+      "url": "https://mrfanghodev.github.io/fletchtime/user-guide/index.html",
+      "fr": "Installer et utiliser",
+      "en": "Install and use (in French)"
+    }
+  },
+  {
+    "id": "fletchscore",
+    "nom": "FletchScore",
+    "statut": "live",
+    "depot": "fletchscore",
+    "description": {
+      "fr": "Scores et classements de tes compétitions : tu saisis le score final de chaque archer, FletchScore calcule les classements et les podiums.",
+      "en": "Scores and rankings for your competitions: enter each archer's final score, FletchScore works out the rankings and podiums."
+    },
+    "points": [
+      {
+        "fr": "Classements par catégorie : sexe, âge et style",
+        "en": "Rankings by category: gender, age and style"
+      },
+      {
+        "fr": "Les archers suivent leurs résultats sur leur téléphone, sur le WiFi de la salle",
+        "en": "Archers follow their results on their phone, on the venue's WiFi"
+      },
+      {
+        "fr": "Export Excel, PDF et CSV",
+        "en": "Excel, PDF and CSV export"
+      }
+    ],
+    "bouton": {
+      "url": "https://mrfanghodev.github.io/fletchscore/guide-utilisateur/index.html",
+      "fr": "Installer et utiliser",
+      "en": "Install and use (in French)"
+    }
+  },
+  {
+    "id": "fletchlog",
+    "nom": "FletchLog",
+    "statut": "live",
+    "depot": "fletchlog",
+    "description": {
+      "fr": "Carnet personnel pour archers : où et sur quoi tu as tiré. Installable sur ton téléphone, fonctionne hors connexion, aucune donnée envoyée sur un serveur.",
+      "en": "Personal shooting log for archers: where and on what you shot. Installable on your phone, works offline, no data sent to a server."
+    },
+    "points": [
+      {
+        "fr": "Lieu, cible, discipline, distance, météo, photo",
+        "en": "Location, target, discipline, distance, weather, photo"
+      },
+      {
+        "fr": "Vues Liste et Carte, filtres et recherche",
+        "en": "List and Map views, filters and search"
+      },
+      {
+        "fr": "100% local -- aucun serveur, aucun compte",
+        "en": "100% local -- no server, no account"
+      }
+    ],
+    "bouton": {
+      "url": "https://mrfanghodev.github.io/fletchlog",
+      "fr": "Ouvrir l'appli",
+      "en": "Open the app"
+    }
+  },
+  {
+    "id": "fletchgames",
+    "nom": "FletchGames",
+    "statut": "live",
+    "depot": "fletchgames",
+    "description": {
+      "fr": "Mini-jeux d'entraînement au tir à l'arc, sur un moteur de score commun. À plusieurs sur un seul téléphone, sans compte, sans serveur.",
+      "en": "Archery training mini-games, built on a shared scoring engine. Played with friends passing a single phone around, no account, no server."
+    },
+    "points": [
+      {
+        "fr": "Pétanque, Triangle, Killer, Bingo, Streak, Suivez-moi",
+        "en": "Bowls, Triangle, Killer, Bingo, Streak, Follow Me"
+      },
+      {
+        "fr": "Un seul moteur, plusieurs jeux interchangeables",
+        "en": "One engine, several interchangeable games"
+      },
+      {
+        "fr": "100% local -- aucun serveur, aucun compte",
+        "en": "100% local -- no server, no account"
+      }
+    ],
+    "bouton": {
+      "url": "https://mrfanghodev.github.io/fletchgames",
+      "fr": "Ouvrir l'appli",
+      "en": "Open the app"
+    }
+  },
+  {
+    "id": "fletchstock",
+    "nom": "FletchStock",
+    "statut": "plan",
+    "depot": "fletchstock",
+    "description": {
+      "fr": "Projet d'inventaire du matériel de club : blasons, buttes, arcs, flèches, carquois, protections. Rien à utiliser pour l'instant.",
+      "en": "Planned club equipment inventory: target faces, butts, bows, arrows, quivers, armguards. Nothing to use yet."
+    },
+    "points": [
+      {
+        "fr": "Prévu : suivi des prêts, retours et réparations",
+        "en": "Planned: tracking of loans, returns and repairs"
+      },
+      {
+        "fr": "Prévu : appli sur ordinateur et consultation web pour les adhérents",
+        "en": "Planned: desktop app and web view for members"
+      },
+      {
+        "fr": "Prévu : une seule base, partagée en réseau local",
+        "en": "Planned: one database, shared on the local network"
+      }
+    ],
+    "bouton": {
+      "url": "https://mrfanghodev.github.io/fletchstock",
+      "fr": "Présentation",
+      "en": "Overview"
+    }
+  }
+]

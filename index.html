@@ -75,7 +75,7 @@
     display:flex; align-items:center; justify-content:center;
     position:relative;
   }
-  .logo-frame svg{ width:100%; height:100%; display:block; border-radius:14px; }
+  .logo-frame img{ width:100%; height:100%; display:block; border-radius:14px; }
   .version-chip{
     position:absolute; bottom:-8px; right:-10px;
     background:var(--gold); color:#1a1206;
@@ -117,7 +117,7 @@
   .site-footer a{ color:var(--gold); text-decoration:none; }
   .site-footer a:hover{ text-decoration:underline; }
 
-  .lang-hidden, .status-hidden{ display:none !important; }
+  .lang-hidden{ display:none !important; }
 </style>
 </head>
 <body>
@@ -168,320 +168,9 @@
 </section>
 
 <main class="page products">
-  <div class="grid">
-
-    <!-- FletchTime -->
-    <article class="card">
-      <div class="card-top">
-        <div class="logo-frame">
-          <svg viewBox="0 0 130 130" role="img" aria-label="FletchTime" xmlns="http://www.w3.org/2000/svg">
-            <g transform="matrix(0.79171051,0,0,0.79171051,58.864507,-213.35603)">
-              <circle cx="8.2298059" cy="362.82373" r="63.668499" fill="#141414" stroke="#d1a13d" stroke-width="6.06366"/>
-              <path d="m 61.012494,319.77816 3.908348,-3.90835 2.053696,2.09042 c 0.51813,0.51813 1.035951,0.77704 1.812992,0.77704 0.77704,0 1.29517,-0.25891 1.812992,-0.77704 l 2.331122,-2.07221 c 3.885203,-4.14443 3.885203,-10.61966 0,-14.50487 l -3.885204,-3.8852 c -4.144422,-3.8852 -10.619659,-3.8852 -14.504862,0 l -2.072212,2.07221 c -1.035951,1.03595 -1.035951,2.59003 0,3.62629 l 1.66857,1.69851 -4.032403,4.0324 C 40.543736,301.35631 28.898926,296.31912 16.207364,294.84404 v -5.63463 h 5.180374 c 1.554082,0 2.590033,-1.03595 2.590033,-2.59003 v -10.36106 c 0,-1.55408 -1.035951,-2.59003 -2.590033,-2.59003 H -4.5138236 c -1.5540814,0 -2.5900328,1.03595 -2.5900328,2.59003 v 10.36075 c 0,1.55408 1.0359514,2.59003 2.5900328,2.59003 h 5.1803742 v 5.63463 c -12.7554416,1.4828 -24.4530206,6.56442 -34.0419746,14.19874 l -4.033329,-4.03333 1.812993,-1.81299 c 1.035951,-1.03596 1.035951,-2.59004 0,-3.6263 l -1.812993,-2.07221 c -3.885203,-3.8852 -10.360748,-3.8852 -14.245951,0 l -4.144423,4.14442 c -3.885204,3.88521 -3.885204,10.36075 0,14.24596 l 2.072211,2.07221 c 0.51813,0.51813 1.035952,0.77704 1.812992,0.77704 0.51813,0 1.295171,-0.25891 1.554082,-0.77704 l 2.072211,-2.07221 4.033329,4.03333 c -9.161242,11.50717 -14.652988,26.04876 -14.652988,41.81269 0,18.39438 7.374172,35.02176 19.288076,47.15445 0.109551,0.17745 0.239778,0.34748 0.397161,0.50486 0.181453,0.18146 0.363833,0.32927 0.556395,0.44716 12.167878,11.90835 28.8125343,19.23808 47.1026155,19.23808 18.3332845,0 35.0137375,-7.36399 47.1890215,-19.32202 0.168801,-0.10245 0.32927,-0.2225 0.470297,-0.36322 0.157075,-0.15707 0.28761,-0.32741 0.397161,-0.50486 11.914213,-12.13269 19.288076,-28.75976 19.288076,-47.15445 -3.08e-4,-15.82966 -5.538652,-30.42618 -14.769019,-41.95588 z m 4.149051,-18.65392 3.885204,3.88521 c 2.072211,1.81299 2.072211,4.92146 0,6.99336 l -0.258911,0.25891 -10.878878,-10.87857 c 2.072211,-2.07221 5.180374,-2.07221 7.252585,-0.25891 z m 0.258911,63.20014 h 5.12205 c -0.629533,15.16247 -6.755749,28.96621 -16.42864,39.46058 l -5.011265,-5.01126 c -1.035951,-1.03596 -2.590032,-1.03596 -3.626292,0 -1.035952,1.03595 -1.035952,2.59003 0,3.62629 l 5.011264,5.01126 c -10.49437,9.67289 -24.298414,15.7988 -39.460583,16.42864 v -5.12205 c 0,-1.55408 -1.0359511,-2.59003 -2.5900325,-2.59003 -1.5540814,0 -2.5900328,1.03595 -2.5900328,2.59003 v 5.12205 C -9.3155527,423.21036 -23.119289,417.08414 -33.613659,407.41125 l 5.011265,-5.01126 c 1.035951,-1.03595 1.035951,-2.59003 0,-3.62629 -1.035952,-1.03596 -2.590033,-1.03596 -3.626293,0 l -5.011264,5.01126 c -9.672892,-10.49437 -15.798799,-24.29811 -16.428641,-39.46058 h 5.12205 c 1.554082,0 2.590033,-1.03595 2.590033,-2.59004 0,-1.55408 -1.035951,-2.59003 -2.590033,-2.59003 H -53.6689 c 0.629532,-15.16248 6.755748,-28.96621 16.42864,-39.46058 l 5.011264,5.01126 c 0.51813,0.51813 1.035952,0.77704 1.812993,0.77704 0.77704,0 1.29517,-0.25891 1.812992,-0.77704 1.035951,-1.03595 1.035951,-2.59003 0,-3.62629 l -5.011265,-5.01127 c 9.859591,-9.08779 22.640337,-15.0449 36.7245856,-16.25459 0.1342386,0.0157 0.2694029,0.0265 0.4048759,0.0265 0.8217868,-0.0586 1.5886439,-0.10338 2.3311221,-0.13547 v 5.05693 c 0,1.55409 1.0359514,2.59004 2.5900328,2.59004 1.5540814,0 2.5900326,-1.03595 2.5900326,-2.59004 v -5.06249 c 0.811295,0.0324 1.663015,0.079 2.590033,0.14072 0.101219,0 0.1975,-0.005 0.290387,-0.0136 13.276657,1.17174 25.389604,6.56103 34.979484,14.81439 0.534177,0.51874 1.064651,0.99892 1.573523,1.4544 l -4.983491,4.98411 c -1.035952,1.03595 -1.035952,2.59003 0,3.62629 0.51813,0.51813 1.035951,0.77704 1.812992,0.77704 0.777041,0 1.29517,-0.25891 1.812992,-0.77704 l 4.97053,-4.97053 c 0.469681,0.52215 0.96374,1.06219 1.505015,1.60315 0.09906,0.14874 0.210461,0.27311 0.326801,0.38574 8.634163,10.21571 14.047835,23.22698 14.637867,37.43065 h -5.12205 c -1.554081,0 -2.590033,1.03596 -2.590033,2.59004 0,1.55439 1.035952,2.59065 2.590033,2.59065 z M 57.90896,316.14693 c -0.08332,-0.0833 -0.174973,-0.17498 -0.269712,-0.26971 -0.336676,-0.36106 -0.677364,-0.7181 -1.021756,-1.07175 -0.126832,-0.26046 -0.298719,-0.50795 -0.521524,-0.73075 -0.206758,-0.20676 -0.43481,-0.37063 -0.674896,-0.49468 -0.326493,-0.37309 -0.688474,-0.75945 -1.138096,-1.05941 l 3.626292,-3.62629 3.626293,3.62629 z" fill="#141414"/>
-              <path d="m 61.012494,320.06913 3.908348,-3.90835 2.053696,2.09042 c 0.51813,0.51813 1.035951,0.77704 1.812992,0.77704 0.77704,0 1.29517,-0.25891 1.812992,-0.77704 l 2.331122,-2.07221 c 3.885203,-4.14443 3.885203,-10.61966 0,-14.50487 l -3.885204,-3.8852 c -4.144422,-3.8852 -10.619659,-3.8852 -14.504862,0 l -2.072212,2.07221 c -1.035951,1.03595 -1.035951,2.59003 0,3.62629 l 1.66857,1.69851 -4.032403,4.0324 C 40.543736,301.64728 28.898926,296.61009 16.207364,295.13501 v -5.63463 h 5.180374 c 1.554082,0 2.590033,-1.03595 2.590033,-2.59003 v -10.36106 c 0,-1.55408 -1.035951,-2.59003 -2.590033,-2.59003 H -4.5138236 c -1.5540814,0 -2.5900328,1.03595 -2.5900328,2.59003 v 10.36075 c 0,1.55408 1.0359514,2.59003 2.5900328,2.59003 h 5.1803742 v 5.63463 c -12.7554416,1.4828 -24.4530206,6.56442 -34.0419746,14.19874 l -4.033329,-4.03333 1.812993,-1.81299 c 1.035951,-1.03596 1.035951,-2.59004 0,-3.6263 l -1.812993,-2.07221 c -3.885203,-3.8852 -10.360748,-3.8852 -14.245951,0 l -4.144423,4.14442 c -3.885204,3.88521 -3.885204,10.36075 0,14.24596 l 2.072211,2.07221 c 0.51813,0.51813 1.035952,0.77704 1.812992,0.77704 0.51813,0 1.295171,-0.25891 1.554082,-0.77704 l 2.072211,-2.07221 4.033329,4.03333 c -9.161242,11.50717 -14.652988,26.04876 -14.652988,41.81269 0,18.39438 7.374172,35.02176 19.288076,47.15445 0.109551,0.17745 0.239778,0.34748 0.397161,0.50486 0.181453,0.18146 0.363833,0.32927 0.556395,0.44716 12.167878,11.90835 28.8125343,19.23808 47.1026155,19.23808 18.3332845,0 35.0137375,-7.36399 47.1890215,-19.32202 0.168801,-0.10245 0.32927,-0.2225 0.470297,-0.36322 0.157075,-0.15707 0.28761,-0.32741 0.397161,-0.50486 11.914213,-12.13269 19.288076,-28.75976 19.288076,-47.15445 -3.08e-4,-15.82966 -5.538652,-30.42618 -14.769019,-41.95588 z m 4.149051,-18.65392 3.885204,3.88521 c 2.072211,1.81299 2.072211,4.92146 0,6.99336 l -0.258911,0.25891 -10.878878,-10.87857 c 2.072211,-2.07221 5.180374,-2.07221 7.252585,-0.25891 z m 0.258911,63.20014 h 5.12205 c -0.629533,15.16247 -6.755749,28.96621 -16.42864,39.46058 l -5.011265,-5.01126 c -1.035951,-1.03596 -2.590032,-1.03596 -3.626292,0 -1.035952,1.03595 -1.035952,2.59003 0,3.62629 l 5.011264,5.01126 c -10.49437,9.67289 -24.298414,15.7988 -39.460583,16.42864 v -5.12205 c 0,-1.55408 -1.0359511,-2.59003 -2.5900325,-2.59003 -1.5540814,0 -2.5900328,1.03595 -2.5900328,2.59003 v 5.12205 C -9.3155527,423.50133 -23.119289,417.37511 -33.613659,407.70222 l 5.011265,-5.01126 c 1.035951,-1.03595 1.035951,-2.59003 0,-3.62629 -1.035952,-1.03596 -2.590033,-1.03596 -3.626293,0 l -5.011264,5.01126 c -9.672892,-10.49437 -15.798799,-24.29811 -16.428641,-39.46058 h 5.12205 c 1.554082,0 2.590033,-1.03595 2.590033,-2.59004 0,-1.55408 -1.035951,-2.59003 -2.590033,-2.59003 H -53.6689 c 0.629532,-15.16248 6.755748,-28.96621 16.42864,-39.46058 l 5.011264,5.01126 c 0.51813,0.51813 1.035952,0.77704 1.812993,0.77704 0.77704,0 1.29517,-0.25891 1.812992,-0.77704 1.035951,-1.03595 1.035951,-2.59003 0,-3.62629 l -5.011265,-5.01127 c 9.859591,-9.08779 22.640337,-15.0449 36.7245856,-16.25459 0.1342386,0.0157 0.2694029,0.0265 0.4048759,0.0265 0.8217868,-0.0586 1.5886439,-0.10338 2.3311221,-0.13547 v 5.05693 c 0,1.55409 1.0359514,2.59004 2.5900328,2.59004 1.5540814,0 2.5900326,-1.03595 2.5900326,-2.59004 v -5.06249 c 0.811295,0.0324 1.663015,0.079 2.590033,0.14072 0.101219,0 0.1975,-0.005 0.290387,-0.0136 13.276657,1.17174 25.389604,6.56103 34.979484,14.81439 0.534177,0.51874 1.064651,0.99892 1.573523,1.4544 l -4.983491,4.98411 c -1.035952,1.03595 -1.035952,2.59003 0,3.62629 0.51813,0.51813 1.035951,0.77704 1.812992,0.77704 0.777041,0 1.29517,-0.25891 1.812992,-0.77704 l 4.97053,-4.97053 c 0.469681,0.52215 0.96374,1.06219 1.505015,1.60315 0.09906,0.14874 0.210461,0.27311 0.326801,0.38574 8.634163,10.21571 14.047835,23.22698 14.637867,37.43065 h -5.12205 c -1.554081,0 -2.590033,1.03596 -2.590033,2.59004 0,1.55439 1.035952,2.59065 2.590033,2.59065 z M 57.90896,316.4379 c -0.08332,-0.0833 -0.174973,-0.17498 -0.269712,-0.26971 -0.336676,-0.36106 -0.677364,-0.7181 -1.021756,-1.07175 -0.126832,-0.26046 -0.298719,-0.50795 -0.521524,-0.73075 -0.206758,-0.20676 -0.43481,-0.37063 -0.674896,-0.49468 -0.326493,-0.37309 -0.688474,-0.75945 -1.138096,-1.05941 l 3.626292,-3.62629 3.626293,3.62629 z" fill="#d1a13d"/>
-              <path fill-rule="evenodd" clip-rule="evenodd" d="m 42.979353,324.14969 c 0.918939,0.88502 1.334404,2.1706 1.107481,3.4259 l -3.459041,19.14363 c -0.37461,2.07348 -2.359123,3.45067 -4.432761,3.07603 -2.073259,-0.37469 -3.450748,-2.35928 -3.076138,-4.43276 l 1.21863,-6.74377 -35.08216889,36.41455 0.2549271,13.67806 c 0.018854,1.01161 -0.36472771,1.98951 -1.06699931,2.71807 l -14.9735089,15.5424 c -1.070618,1.11128 -2.705228,1.46839 -4.141601,0.90446 -1.436411,-0.56393 -2.391698,-1.93737 -2.420456,-3.48034 l -0.213281,-11.44352 -11.443525,0.21328 c -1.542816,0.0288 -2.951058,-0.87454 -3.568036,-2.28902 -0.616981,-1.41448 -0.321222,-3.06117 0.749395,-4.17245 l 14.973661,-15.54242 c 0.702042,-0.72855 1.664769,-1.14868 2.676453,-1.16754 l 13.6780283,-0.25493 35.0820907,-36.41462 -6.693831,1.469 c -2.057856,0.45165 -4.092309,-0.85063 -4.544304,-2.90871 -0.451612,-2.05809 0.850972,-4.09262 2.908829,-4.54427 l 19.00145,-4.16997 c 1.246115,-0.27346 2.546148,0.0939 3.464706,0.97894 z m -56.705772,53.36084 -4.469002,0.0833 -7.486831,7.77121 4.469003,-0.0833 z m -1.991773,13.06514 0.0833,4.46909 7.4868297,-7.77121 -0.083292,-4.46909 z" fill="#d1a13d"/>
-            </g>
-          </svg>
-          <span class="version-chip mono" id="ft-version"></span>
-        </div>
-        <span class="status" id="ft-status">
-          <span class="ring live" id="ft-status-ring"></span>
-          <span data-lang="fr" data-status="live">Déployé</span>
-          <span data-lang="en" data-status="live">Deployed</span>
-          <span data-lang="fr" data-status="dev" class="status-hidden">En développement</span>
-          <span data-lang="en" data-status="dev" class="status-hidden">In development</span>
-        </span>
-      </div>
-      <h2>FletchTime</h2>
-      <p class="desc">
-        <span data-lang="fr">Chronomètre de compétition pour les formats Indoor et Flint. Installé sur un seul PC, il affiche le temps sur tous les écrans du pas de tir.</span>
-        <span data-lang="en">Competition timer for Indoor and Flint formats. Installed on a single PC, it shows the time on every screen along the shooting line.</span>
-      </p>
-      <ul class="features">
-        <li><span data-lang="fr">Un écran par pas de tir : tablette, téléphone ou PC</span><span data-lang="en">One screen per lane: tablet, phone or PC</span></li>
-        <li><span data-lang="fr">Sons automatiques et télécommande à gros boutons</span><span data-lang="en">Automatic sounds and a big-button remote control</span></li>
-        <li><span data-lang="fr">Sans Internet, sur le WiFi de la salle</span><span data-lang="en">No Internet needed, on the venue's WiFi</span></li>
-      </ul>
-      <div class="card-actions">
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchtime/user-guide/index.html" target="_blank" rel="noopener" data-lang="fr">Installer et utiliser</a>
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchtime/user-guide/index.html" target="_blank" rel="noopener" data-lang="en">Install and use (in French)</a>
-        <a class="btn-ghost" href="https://github.com/MrFanghoDev/fletchtime" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </article>
-
-    <!-- FletchScore -->
-    <article class="card">
-      <div class="card-top">
-        <div class="logo-frame">
-          <svg viewBox="0 0 130 130" role="img" aria-label="FletchScore" xmlns="http://www.w3.org/2000/svg">
-            <g transform="matrix(0.18666471,0,0,0.18666471,-170.60162,171.59672)">
-              <g transform="matrix(1.340025,0,0,1.340025,1413.5348,-1295.2668)">
-                <g transform="matrix(1.0017798,0,0,1.0017798,-334.81222,287.09875)">
-                  <rect style="fill:#141414;fill-opacity:1;stroke:#141414;stroke-width:24.7715;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:999.7" width="366.79437" height="388.24512" x="58.454269" y="111.09064" rx="43.452919" ry="51.38768"/>
-                  <rect style="fill:#141414;fill-opacity:1;stroke:#d1a13d;stroke-width:19.2674;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:999.7" width="338.83932" height="370.45175" x="74.543587" y="120.86723" rx="40.141174" ry="49.032574"/>
-                  <path style="fill:#141414;stroke:#141414;stroke-width:24.4555" d="m 411.68302,499.65503 h -298.38 c -5.523,0 -10,-4.478 -10,-10 0,-5.522 4.478,-10 10,-10 13.085,0 24.766,-8.769 28.405,-21.324 3.155,-10.9 12.782,-18.227 23.954,-18.227 h 281.61 c 3.891,0 7.617,1.658 10.225,4.55 2.601,2.885 3.863,6.754 3.462,10.613 -2.633,25.306 -23.816,44.388 -49.276,44.388 z m -258.629,-20 h 258.629 c 12.76,0 23.719,-8.033 27.822,-19.551 h -273.843 c -2.181,0 -4.088,1.523 -4.744,3.792 -1.679,5.793 -4.377,11.102 -7.864,15.759 z"/>
-                  <path style="fill:#d1a13d;stroke:none" d="m -255.12739,1145.349 c -27.322,0 -49.55,-22.229 -49.55,-49.551 0,-5.522 4.477,-10 10,-10 5.522,0 10,4.478 10,10 0,16.294 13.256,29.551 29.55,29.551 5.522,0 10,4.478 10,10 0,5.523 -4.478,10 -10,10 z" transform="matrix(0.99822336,0,0,0.99822336,368.84984,-643.71083)"/>
-                  <path style="fill:#d1a13d;stroke:none" d="M 43.252614,1145.349 H -255.12739 c -5.523,0 -10,-4.478 -10,-10 0,-5.522 4.478,-10 10,-10 13.085,0 24.766,-8.769 28.405,-21.324 3.155,-10.9 12.782,-18.227 23.954,-18.227 H 78.841614 c 3.891,0 7.617,1.658 10.225,4.55 2.601,2.885 3.863,6.754 3.462,10.613 -2.633,25.306 -23.816,44.388 -49.276,44.388 z m -258.629004,-20 H 43.252614 c 12.76,0 23.719,-8.033 27.822,-19.551 H -202.76839 c -2.181,0 -4.088,1.523 -4.744,3.792 -1.679,5.793 -4.377,11.102 -7.864,15.759 z" transform="matrix(0.99822336,0,0,0.99822336,368.84984,-643.71083)"/>
-                </g>
-                <g transform="translate(-388.41729,236.80933)">
-                  <path style="fill:#141414;stroke:#141414;stroke-width:24.499;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:999.7" d="m -346.18867,715.83953 c 0,0 152.02201,-35.9107 216.66128,57.45714 64.639278,93.36784 47.880953,195.11489 47.880953,195.11489 0,0 -124.490463,-40.69884 -178.356523,-112.52026 -53.86607,-71.82141 -86.18571,-140.05177 -86.18571,-140.05177 z" transform="translate(399.43361,-632.0189)"/>
-                  <path style="fill:#141414;stroke:#141414;stroke-width:24.4555" d="m 182.71302,350.33503 c -4.559,0 -8.553,-3.078 -9.688,-7.51 h 10e-4 c -4.957,-17.337 -7.735,-35.289 -8.279,-53.44 -1.895,-63.042 23.63,-123.726 70.028,-166.492 38.46,-35.477004 88.474,-55.882004 140.827,-57.453004 25.885,-0.783 51.341,2.968 75.672,11.131 4.078,1.263 7.043,5.063 7.043,9.555 0,5.522 -4.473,10 -9.995,10 -1.085,0 -2.173,-0.177 -3.201,-0.523 -22.143,-7.457 -45.334,-10.879 -68.919,-10.173 -47.536,1.428 -92.948,19.953004 -127.869,52.166004 -42.137,38.838 -65.315,93.943 -63.596,151.188 0.482,16.018 2.872,31.855 7.111,47.1 0.718,1.556 1.045,3.317 0.867,5.147 -0.059,0.604 -0.153,1.079 -0.229,1.426 -0.988,4.528 -4.959,7.794 -9.593,7.877 -0.059,0.001 -0.12,0.001 -0.18,0.001 z m -0.113,-10.015 -9.6,2.406 0.027,0.099 9.574,-2.505 z" transform="matrix(-1.0017798,0,0,1.0017798,493.69869,-3.2426687)"/>
-                  <path style="fill:#141414;stroke:#141414;stroke-width:24.4555" d="m 177.83702,411.62503 c -5.367,0 -9.806,-4.258 -9.988,-9.662 -0.688,-20.38 1.004,-41.722 5.032,-63.433 1.007,-5.431 6.223,-9.015 11.656,-8.008 5.43,1.007 9.016,6.226 8.008,11.656 -3.764,20.288 -5.348,40.175 -4.708,59.108 0.187,5.52 -4.137,10.145 -9.656,10.332 -0.115,0.005 -0.231,0.007 -0.344,0.007 z" transform="matrix(-1.0017798,0,0,1.0017798,493.69869,-3.2426687)"/>
-                  <path style="fill:#141414;stroke:#141414;stroke-width:24.4555" d="m 182.76402,350.06503 c -2.347,0 -4.659,-0.826 -6.498,-2.398 -2.719,-2.323 -3.989,-5.921 -3.333,-9.436 6.541,-35.06 18.855,-69.833 36.603,-103.354 27.697,-52.341 66.923,-96.978 110.449,-125.687 43.788,-28.882004 90.025,-40.534004 130.186,-32.815004 3.09,0.594 5.72,2.607 7.1,5.436 1.38,2.827 1.348,6.14 -0.085,8.94 -12.754,24.921004 -27.597,49.455004 -44.115,72.921004 -10.583,15.031 -21.794,29.561 -33.323,43.184 -17.441,20.653 -36.132,39.939 -55.545,57.313 -2.112,1.89 -4.922,2.796 -7.749,2.489 l -42.12,-4.575 9.583,25.541 c 1.593,4.245 0.131,9.03 -3.564,11.66 -31.192,22.2 -62.901,39.093 -94.247,50.207 -1.091,0.385 -2.22,0.574 -3.342,0.574 z m 242.039,-256.066004 c -69.636,0 -149.658,59.652004 -197.591,150.232004 -13.767,26.003 -24.072,52.763 -30.741,79.771 21.947,-9.297 44.056,-21.563 65.994,-36.619 l -12.564,-33.486 c -1.22,-3.25 -0.666,-6.901 1.463,-9.644 2.127,-2.743 5.522,-4.182 8.979,-3.811 l 53.815,5.846 c 17.544,-15.974 34.455,-33.566 50.314,-52.347 11.155,-13.181 22.002,-27.236 32.244,-41.784 13.182,-18.726 25.257,-38.149 36.002,-57.897004 -2.622,-0.175 -5.261,-0.261 -7.915,-0.261 z" transform="matrix(-1.0017798,0,0,1.0017798,493.69869,-3.2426687)"/>
-                  <path style="fill:#d1a13d;stroke:none" d="m 312.91542,348.47876 c 4.559,0 8.553,-3.078 9.688,-7.51 h -0.001 c 4.95701,-17.337 7.73501,-35.289 8.27901,-53.44 1.895,-63.042 -23.63001,-123.726 -70.02801,-166.49199 -38.46,-35.477004 -88.474,-55.882004 -140.827,-57.453004 -25.885001,-0.783 -51.341001,2.968 -75.671999,11.131 -4.078,1.263 -7.043,5.063 -7.043,9.555 0,5.522 4.473,10 9.994998,10 1.085,0 2.173,-0.177 3.201,-0.523 22.143,-7.457 45.334,-10.879 68.919001,-10.173 47.536,1.428 92.948,19.953004 127.869,52.166004 42.137,38.83799 65.315,93.94299 63.596,151.18799 -0.482,16.018 -2.872,31.855 -7.111,47.1 -0.718,1.556 -1.045,3.317 -0.867,5.147 0.059,0.604 0.153,1.079 0.229,1.426 0.988,4.528 4.959,7.794 9.593,7.877 0.059,0.001 0.12,0.001 0.18,0.001 z m 0.113,-10.015 9.6,2.406 -0.027,0.099 -9.574,-2.505 z"/>
-                  <path style="fill:#d1a13d;stroke:none" d="m 317.79142,409.76876 c 5.367,0 9.80601,-4.258 9.98801,-9.662 0.688,-20.38 -1.004,-41.722 -5.03201,-63.433 -1.007,-5.431 -6.223,-9.015 -11.656,-8.008 -5.43,1.007 -9.016,6.226 -8.008,11.656 3.764,20.288 5.348,40.175 4.708,59.108 -0.187,5.52 4.137,10.145 9.656,10.332 0.115,0.005 0.231,0.007 0.344,0.007 z"/>
-                  <path style="fill:#d1a13d;stroke:none" d="m 312.86442,348.20876 c 2.347,0 4.659,-0.826 6.498,-2.398 2.719,-2.323 3.98901,-5.921 3.333,-9.436 -6.541,-35.06 -18.855,-69.833 -36.603,-103.354 -27.697,-52.341 -66.923,-96.97799 -110.449,-125.68699 -43.788,-28.882004 -90.025001,-40.534004 -130.186001,-32.815004 -3.089998,0.594 -5.719998,2.607 -7.099998,5.436 -1.38,2.827 -1.348,6.14 0.085,8.94 12.753998,24.921004 27.596998,49.455004 44.114998,72.920994 10.583,15.031 21.794001,29.561 33.323001,43.184 17.441,20.653 36.132,39.939 55.545,57.313 2.112,1.89 4.922,2.796 7.749,2.489 l 42.12,-4.575 -9.583,25.541 c -1.593,4.245 -0.131,9.03 3.564,11.66 31.192,22.2 62.901,39.093 94.247,50.207 1.091,0.385 2.22,0.574 3.342,0.574 z M 70.825419,92.142766 c 69.636001,0 149.658001,59.651994 197.591001,150.231994 13.767,26.003 24.072,52.763 30.741,79.771 -21.947,-9.297 -44.056,-21.563 -65.994,-36.619 l 12.564,-33.486 c 1.22,-3.25 0.666,-6.901 -1.463,-9.644 -2.127,-2.743 -5.522,-4.182 -8.979,-3.811 l -53.815,5.846 c -17.544,-15.974 -34.455,-33.566 -50.314,-52.347 -11.155,-13.181 -22.002,-27.236 -32.244001,-41.784 -13.182,-18.72599 -25.257,-38.14899 -36.002,-57.896994 2.622,-0.175 5.261,-0.261 7.915,-0.261 z"/>
-                  <path fill-rule="evenodd" clip-rule="evenodd" d="m -39.427589,634.24787 11.192362,-15.54721 c 3.440648,-4.77979 10.049108,-5.96305 14.760716,-2.64342 4.7108977,3.32042 5.7394185,9.88754 2.298791,14.66737 l -31.771452,44.13288 c -2.083457,2.89433 -5.454269,4.59159 -8.98243,4.52445 -3.529171,-0.0666 -6.748492,-1.89023 -8.579599,-4.85896 l -27.928493,-45.27062 c -3.025107,-4.90328 -1.43374,-11.41989 3.554857,-14.55572 4.988026,-3.13488 11.484822,-1.70227 14.50993,3.20102 l 9.57383,14.80192" style="fill:#d1a13d;stroke:#141414;stroke-width:1.44322" transform="translate(368.20041,-233.61703)"/>
-                </g>
-              </g>
-            </g>
-          </svg>
-          <span class="version-chip mono" id="fs-version"></span>
-        </div>
-        <span class="status" id="fs-status">
-          <span class="ring live" id="fs-status-ring"></span>
-          <span data-lang="fr" data-status="live">Déployé</span>
-          <span data-lang="en" data-status="live">Deployed</span>
-          <span data-lang="fr" data-status="dev" class="status-hidden">En développement</span>
-          <span data-lang="en" data-status="dev" class="status-hidden">In development</span>
-        </span>
-      </div>
-      <h2>FletchScore</h2>
-      <p class="desc">
-        <span data-lang="fr">Scores et classements de tes compétitions : tu saisis le score final de chaque archer, FletchScore calcule les classements et les podiums.</span>
-        <span data-lang="en">Scores and rankings for your competitions: enter each archer's final score, FletchScore works out the rankings and podiums.</span>
-      </p>
-      <ul class="features">
-        <li><span data-lang="fr">Classements par catégorie : sexe, âge et style</span><span data-lang="en">Rankings by category: gender, age and style</span></li>
-        <li><span data-lang="fr">Les archers suivent leurs résultats sur leur téléphone, sur le WiFi de la salle</span><span data-lang="en">Archers follow their results on their phone, on the venue's WiFi</span></li>
-        <li><span data-lang="fr">Export Excel, PDF et CSV</span><span data-lang="en">Excel, PDF and CSV export</span></li>
-      </ul>
-      <div class="card-actions">
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchscore/guide-utilisateur/index.html" target="_blank" rel="noopener" data-lang="fr">Installer et utiliser</a>
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchscore/guide-utilisateur/index.html" target="_blank" rel="noopener" data-lang="en">Install and use (in French)</a>
-        <a class="btn-ghost" href="https://github.com/MrFanghoDev/fletchscore" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </article>
-
-    <!-- FletchLog -->
-    <article class="card">
-      <div class="card-top">
-        <div class="logo-frame">
-          <svg viewBox="0 0 130 130" role="img" aria-label="FletchLog" xmlns="http://www.w3.org/2000/svg">
-            <rect width="130" height="130" rx="28" fill="#141414"/>
-            <ellipse cx="65" cy="86.34" rx="38.09" ry="15.74" fill="none" stroke="#141414" stroke-width="7.62"/>
-            <ellipse cx="65" cy="86.34" rx="38.09" ry="15.74" fill="none" stroke="#d1a13d" stroke-width="6.09"/>
-            <ellipse cx="65" cy="86.34" rx="22.34" ry="9.14" fill="none" stroke="#141414" stroke-width="7.62"/>
-            <ellipse cx="65" cy="86.34" rx="22.34" ry="9.14" fill="none" stroke="#d1a13d" stroke-width="6.09"/>
-            <g transform="translate(65,56.95) scale(1.574) translate(-44.843,-39.079)">
-              <path stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#141414"
-                d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543"
-                style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-              <path stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#d1a13d"
-                d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543"
-                style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-            </g>
-            <circle cx="65" cy="86.34" r="3.05" fill="#d1a13d"/>
-          </svg>
-          <span class="version-chip mono" id="fl-version"></span>
-        </div>
-        <span class="status" id="fl-status">
-          <span class="ring live" id="fl-status-ring"></span>
-          <span data-lang="fr" data-status="live">Déployé</span>
-          <span data-lang="en" data-status="live">Deployed</span>
-          <span data-lang="fr" data-status="dev" class="status-hidden">En développement</span>
-          <span data-lang="en" data-status="dev" class="status-hidden">In development</span>
-        </span>
-      </div>
-      <h2>FletchLog</h2>
-      <p class="desc">
-        <span data-lang="fr">Carnet personnel pour archers : où et sur quoi tu as tiré. Installable sur ton téléphone, fonctionne hors connexion, aucune donnée envoyée sur un serveur.</span>
-        <span data-lang="en">Personal shooting log for archers: where and on what you shot. Installable on your phone, works offline, no data sent to a server.</span>
-      </p>
-      <ul class="features">
-        <li><span data-lang="fr">Lieu, cible, discipline, distance, météo, photo</span><span data-lang="en">Location, target, discipline, distance, weather, photo</span></li>
-        <li><span data-lang="fr">Vues Liste et Carte, filtres et recherche</span><span data-lang="en">List and Map views, filters and search</span></li>
-        <li><span data-lang="fr">100% local -- aucun serveur, aucun compte</span><span data-lang="en">100% local -- no server, no account</span></li>
-      </ul>
-      <div class="card-actions">
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchlog" target="_blank" rel="noopener" data-lang="fr">Ouvrir l'appli</a>
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchlog" target="_blank" rel="noopener" data-lang="en">Open the app</a>
-        <a class="btn-ghost" href="https://github.com/MrFanghoDev/fletchlog" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </article>
-
-    <!-- FletchGames -->
-    <article class="card">
-      <div class="card-top">
-        <div class="logo-frame">
-          <svg viewBox="0 0 130 130" role="img" aria-label="FletchGames" xmlns="http://www.w3.org/2000/svg">
-            <rect width="130" height="130" rx="28" fill="#141414"/>
-            <g transform="scale(1.3)">
-              <g stroke="#141414" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                <g transform="rotate(0 50 50)">
-                  <line x1="50" y1="8" x2="50" y2="92" stroke-width="5"/>
-                  <path d="M 42 82 L 50 94 L 58 82" stroke-width="5"/>
-                  <g transform="translate(50,26) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="4.5" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-                <g transform="rotate(120 50 50)">
-                  <line x1="50" y1="8" x2="50" y2="92" stroke-width="5"/>
-                  <path d="M 42 82 L 50 94 L 58 82" stroke-width="5"/>
-                  <g transform="translate(50,26) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="4.5" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-                <g transform="rotate(240 50 50)">
-                  <line x1="50" y1="8" x2="50" y2="92" stroke-width="5"/>
-                  <path d="M 42 82 L 50 94 L 58 82" stroke-width="5"/>
-                  <g transform="translate(50,26) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="4.5" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-              </g>
-              <g stroke="#d1a13d" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                <g transform="rotate(0 50 50)">
-                  <line x1="50" y1="8" x2="50" y2="92" stroke-width="3"/>
-                  <path d="M 42 82 L 50 94 L 58 82" stroke-width="3"/>
-                  <g transform="translate(50,26) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="3" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-                <g transform="rotate(120 50 50)">
-                  <line x1="50" y1="8" x2="50" y2="92" stroke-width="3"/>
-                  <path d="M 42 82 L 50 94 L 58 82" stroke-width="3"/>
-                  <g transform="translate(50,26) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="3" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-                <g transform="rotate(240 50 50)">
-                  <line x1="50" y1="8" x2="50" y2="92" stroke-width="3"/>
-                  <path d="M 42 82 L 50 94 L 58 82" stroke-width="3"/>
-                  <g transform="translate(50,26) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="3" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-              </g>
-              <circle cx="50" cy="50" r="9" fill="#141414"/>
-              <circle cx="50" cy="50" r="9" fill="none" stroke="#141414" stroke-width="4"/>
-              <g fill="none" stroke="#d1a13d" stroke-width="2">
-                <circle cx="50" cy="50" r="9"/>
-                <circle cx="50" cy="50" r="3"/>
-              </g>
-            </g>
-          </svg>
-          <span class="version-chip mono" id="fg-version"></span>
-        </div>
-        <span class="status" id="fg-status">
-          <span class="ring live" id="fg-status-ring"></span>
-          <span data-lang="fr" data-status="live">Déployé</span>
-          <span data-lang="en" data-status="live">Deployed</span>
-          <span data-lang="fr" data-status="dev" class="status-hidden">En développement</span>
-          <span data-lang="en" data-status="dev" class="status-hidden">In development</span>
-        </span>
-      </div>
-      <h2>FletchGames</h2>
-      <p class="desc">
-        <span data-lang="fr">Mini-jeux d'entraînement au tir à l'arc, sur un moteur de score commun. À plusieurs sur un seul téléphone, sans compte, sans serveur.</span>
-        <span data-lang="en">Archery training mini-games, built on a shared scoring engine. Played with friends passing a single phone around, no account, no server.</span>
-      </p>
-      <ul class="features">
-        <li><span data-lang="fr">Pétanque, Triangle, Killer, Bingo, Streak, Suivez-moi</span><span data-lang="en">Bowls, Triangle, Killer, Bingo, Streak, Follow Me</span></li>
-        <li><span data-lang="fr">Un seul moteur, plusieurs jeux interchangeables</span><span data-lang="en">One engine, several interchangeable games</span></li>
-        <li><span data-lang="fr">100% local -- aucun serveur, aucun compte</span><span data-lang="en">100% local -- no server, no account</span></li>
-      </ul>
-      <div class="card-actions">
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchgames" target="_blank" rel="noopener" data-lang="fr">Ouvrir l'appli</a>
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchgames" target="_blank" rel="noopener" data-lang="en">Open the app</a>
-        <a class="btn-ghost" href="https://github.com/MrFanghoDev/fletchgames" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </article>
-
-    <!-- FletchStock -->
-    <article class="card">
-      <div class="card-top">
-        <div class="logo-frame">
-          <svg viewBox="0 0 130 130" role="img" aria-label="FletchStock" xmlns="http://www.w3.org/2000/svg">
-            <rect width="130" height="130" rx="28" fill="#141414"/>
-            <g transform="translate(1.242,4.037) scale(1.3)">
-              <g stroke="#141414" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                <path stroke-width="5" d="M 28 50 Q 50 56 72 50 L 68 88 Q 50 95 32 88 Z"/>
-                <line x1="40" y1="66" x2="60" y2="66" stroke-width="4"/>
-                <line x1="38" y1="74" x2="62" y2="74" stroke-width="4"/>
-                <line x1="40" y1="82" x2="60" y2="82" stroke-width="4"/>
-                <g transform="translate(-19,0) rotate(-16 50 50)">
-                  <line x1="50" y1="13" x2="50" y2="50" stroke-width="5"/>
-                  <g transform="translate(50,31) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="4.5" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-                <g>
-                  <line x1="50" y1="1" x2="49.897" y2="53.003" stroke-width="5"/>
-                  <g transform="translate(50,19) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="4.5" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-                <g transform="translate(19,0) rotate(16 50 50)">
-                  <line x1="50" y1="17" x2="50" y2="50" stroke-width="5"/>
-                  <g transform="translate(50,35) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="4.5" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-              </g>
-              <g stroke="#d1a13d" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                <path stroke-width="3" d="M 28 50 Q 50 56 72 50 L 68 88 Q 50 95 32 88 Z"/>
-                <line x1="40" y1="66" x2="60" y2="66" stroke-width="2.4"/>
-                <line x1="38" y1="74" x2="62" y2="74" stroke-width="2.4"/>
-                <line x1="40" y1="82" x2="60" y2="82" stroke-width="2.4"/>
-                <g transform="translate(-19,0) rotate(-16 50 50)">
-                  <line x1="50" y1="13" x2="50" y2="50" stroke-width="3"/>
-                  <g transform="translate(50,31) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="3" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-                <g>
-                  <line x1="50" y1="1" x2="49.965" y2="52.694" stroke-width="3"/>
-                  <g transform="translate(50,19) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="3" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-                <g transform="translate(19,0) rotate(16 50 50)">
-                  <line x1="50" y1="17" x2="50" y2="50" stroke-width="3"/>
-                  <g transform="translate(50,35) scale(0.85) translate(-44.843,-39.079)">
-                    <path stroke-width="3" d="M 62.853 39.187 L 34.723 39.187 L 25.508 29.226 L 51.190 29.365 L 56.032 39.187 L 51.190 49.009 L 25.508 49.148 L 34.723 39.187 M 39.680 29.831 L 46.066 39.187 L 39.680 48.543" style="transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0, 1, -1, 0, 0.662491, -0.108498)"/>
-                  </g>
-                </g>
-              </g>
-            </g>
-          </svg>
-          <span class="version-chip mono" id="fst-version"></span>
-        </div>
-        <span class="status" id="fst-status">
-          <span class="ring plan" id="fst-status-ring"></span>
-          <span data-lang="fr" data-status="plan">Projet</span>
-          <span data-lang="en" data-status="plan">Planned</span>
-          <span data-lang="fr" data-status="live" class="status-hidden">Déployé</span>
-          <span data-lang="en" data-status="live" class="status-hidden">Deployed</span>
-        </span>
-      </div>
-      <h2>FletchStock</h2>
-      <p class="desc">
-        <span data-lang="fr">Projet d'inventaire du matériel de club : blasons, buttes, arcs, flèches, carquois, protections. Rien à utiliser pour l'instant.</span>
-        <span data-lang="en">Planned club equipment inventory: target faces, butts, bows, arrows, quivers, armguards. Nothing to use yet.</span>
-      </p>
-      <ul class="features">
-        <li><span data-lang="fr">Prévu : suivi des prêts, retours et réparations</span><span data-lang="en">Planned: tracking of loans, returns and repairs</span></li>
-        <li><span data-lang="fr">Prévu : appli sur ordinateur et consultation web pour les adhérents</span><span data-lang="en">Planned: desktop app and web view for members</span></li>
-        <li><span data-lang="fr">Prévu : une seule base, partagée en réseau local</span><span data-lang="en">Planned: one database, shared on the local network</span></li>
-      </ul>
-      <div class="card-actions">
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchstock" target="_blank" rel="noopener" data-lang="fr">Présentation</a>
-        <a class="btn-primary" href="https://mrfanghodev.github.io/fletchstock" target="_blank" rel="noopener" data-lang="en">Overview</a>
-        <a class="btn-ghost" href="https://github.com/MrFanghoDev/fletchstock" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </article>
-
+  <!-- Cartes générées depuis projets.json (voir afficherProjets plus bas) -->
+  <div class="grid" id="projets">
+    <noscript><p>Les projets sont tous sur / All projects are on <a href="https://github.com/MrFanghoDev">GitHub</a>.</p></noscript>
   </div>
 </main>
 
@@ -544,37 +233,113 @@
   const themeMemorise = relire('fletchapps_theme');
   setTheme(['light', 'dark'].includes(themeMemorise) ? themeMemorise : 'system');
 
+  // ---------- Cartes de projet ----------
+  // Tout vient de projets.json et de logos/<id>.svg : ajouter un projet ne
+  // demande pas de toucher à cette page (voir CONTRIBUTING.md).
+  const STATUTS = {
+    live: { fr: 'Déployé', en: 'Deployed' },
+    dev: { fr: 'En développement', en: 'In development' },
+    plan: { fr: 'Projet', en: 'Planned' },
+  };
+
+  function creer(balise, classe, texte){
+    const el = document.createElement(balise);
+    if(classe) el.className = classe;
+    if(texte) el.textContent = texte; // jamais de HTML venu du JSON
+    return el;
+  }
+
+  // Un élément par langue ; setLang() cache celui qui ne sert pas.
+  function bilingue(textes, balise = 'span', classe = ''){
+    return ['fr', 'en'].map(lang=>{
+      const el = creer(balise, classe, textes[lang]);
+      el.dataset.lang = lang;
+      return el;
+    });
+  }
+
+  function lien(el, url){
+    el.href = url;
+    el.target = '_blank';
+    el.rel = 'noopener';
+    return el;
+  }
+
+  function mettreStatut(zone, statut){
+    zone.replaceChildren(creer('span', `ring ${statut}`), ...bilingue(STATUTS[statut]));
+  }
+
+  function creerCarte(projet){
+    const carte = creer('article', 'card');
+
+    const logo = creer('img');
+    logo.src = `logos/${projet.id}.svg`;
+    logo.alt = projet.nom;
+    const version = creer('span', 'version-chip mono');
+    const cadre = creer('div', 'logo-frame');
+    cadre.append(logo, version);
+    const statut = creer('span', 'status');
+    mettreStatut(statut, projet.statut);
+    const haut = creer('div', 'card-top');
+    haut.append(cadre, statut);
+
+    const description = creer('p', 'desc');
+    description.append(...bilingue(projet.description));
+
+    const points = creer('ul', 'features');
+    projet.points.forEach(point=>{
+      const li = creer('li');
+      li.append(...bilingue(point));
+      points.append(li);
+    });
+
+    const actions = creer('div', 'card-actions');
+    actions.append(...bilingue(projet.bouton, 'a', 'btn-primary').map(a=>lien(a, projet.bouton.url)));
+    if(projet.depot){
+      actions.append(lien(creer('a', 'btn-ghost', 'GitHub'), `https://github.com/MrFanghoDev/${projet.depot}`));
+      chargerVersion(projet.depot, version, statut);
+    }
+
+    carte.append(haut, creer('h2', '', projet.nom), description, points, actions);
+    return carte;
+  }
+
   // La version vient de la dernière Release GitHub. Tant que GitHub n'a
   // pas répondu, ou s'il ne répond pas (limite d'appels partagée par
   // réseau, ex. le wifi du club), AUCUNE version n'est affichée : une
   // version de secours écrite dans la page finit toujours périmée.
-  // Le statut écrit dans la page reste alors tel quel ; une première
+  // Le statut de projets.json reste alors tel quel ; une première
   // Release publiée le fait passer tout seul à "Déployé".
-  function setStatus(prefix, status){
-    document.querySelectorAll(`#${prefix}-status [data-status]`).forEach(el=>{
-      el.classList.toggle('status-hidden', el.dataset.status !== status);
-    });
-    const ring = document.getElementById(`${prefix}-status-ring`);
-    ring.classList.toggle('live', status === 'live');
-    ring.classList.toggle('dev', status === 'dev');
-    ring.classList.toggle('plan', status === 'plan');
-  }
-
-  async function loadStatusAndVersion(repo, prefix){
+  async function chargerVersion(depot, version, statut){
     try{
-      const res = await fetch(`https://api.github.com/repos/MrFanghoDev/${repo}/releases/latest`);
+      const res = await fetch(`https://api.github.com/repos/MrFanghoDev/${depot}/releases/latest`);
       if(!res.ok) return; // pas de Release (404), limite atteinte...
       const data = await res.json();
       if(!data || !data.tag_name) return;
-      document.getElementById(`${prefix}-version`).textContent = data.tag_name;
-      setStatus(prefix, 'live');
+      version.textContent = data.tag_name;
+      mettreStatut(statut, 'live');
+      setLang(document.documentElement.lang);
     }catch(e){ /* hors ligne : rien à afficher */ }
   }
-  loadStatusAndVersion('fletchtime', 'ft');
-  loadStatusAndVersion('fletchscore', 'fs');
-  loadStatusAndVersion('fletchlog', 'fl');
-  loadStatusAndVersion('fletchgames', 'fg');
-  loadStatusAndVersion('fletchstock', 'fst');
+
+  async function afficherProjets(){
+    const grille = document.getElementById('projets');
+    try{
+      const res = await fetch('projets.json');
+      if(!res.ok) throw new Error(`projets.json : ${res.status}`);
+      grille.replaceChildren(...(await res.json()).map(creerCarte));
+    }catch(e){
+      // Fichier ouvert sans serveur local, JSON mal écrit, réseau coupé...
+      console.error(e);
+      const message = creer('p');
+      message.append(
+        ...bilingue({ fr: "La liste des projets n'a pas pu être chargée. Ils sont tous sur ", en: 'The project list could not be loaded. They are all on ' }),
+        lien(creer('a', '', 'GitHub'), 'https://github.com/MrFanghoDev'), '.');
+      grille.replaceChildren(message);
+    }
+    setLang(document.documentElement.lang);
+  }
+  afficherProjets();
 </script>
 
 </body>

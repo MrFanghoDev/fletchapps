@@ -29,16 +29,15 @@ Le flux classique de l'open source, rien de plus :
    changement, pas seulement le *quoi*
 
 Pas besoin de discuter d'un petit changement à l'avance -- mais pour
-quelque chose de plus structurant (ex. rendre les cartes de projet
-pilotées par une config plutôt qu'écrites en dur, voir les Issues
-ouvertes à ce sujet), ouvrir une Issue d'abord pour en discuter évite
+quelque chose de plus structurant, ouvrir une Issue d'abord pour en discuter évite
 de coder dans une direction qui ne conviendrait pas.
 
 ### Installation pour développer
 
 Aucune installation ni build nécessaire (HTML/CSS pur, aucune
-dépendance, pas de `npm install`) -- ouvre `index.html` dans un
-navigateur, ou sers le dossier avec un petit serveur local :
+dépendance, pas de `npm install`) -- sers le dossier avec un petit serveur
+local (en ouvrant `index.html` directement, le navigateur refuse de lire
+`projets.json` et les cartes ne s'affichent pas) :
 
 ```bash
 git clone https://github.com/MrFanghoDev/fletchapps.git
@@ -47,11 +46,34 @@ python3 -m http.server 8080
 # puis ouvrir http://localhost:8080/ dans un navigateur
 ```
 
+### Ajouter ou modifier une carte de projet
+
+Tout est dans `projets.json`, dans l'ordre d'affichage. Pour un nouveau
+projet : une entrée comme celle-ci, et son dessin carré dans
+`logos/<id>.svg`.
+
+```json
+{
+  "id": "fletchexemple",
+  "nom": "FletchExemple",
+  "statut": "plan",
+  "depot": "fletchexemple",
+  "description": { "fr": "...", "en": "..." },
+  "points": [{ "fr": "Prévu : ...", "en": "Planned: ..." }],
+  "bouton": { "url": "https://...", "fr": "Présentation", "en": "Overview" }
+}
+```
+
+- `statut` : `live` (Déployé), `dev` (En développement) ou `plan` (Projet).
+  Une Release publiée sur GitHub le fait passer tout seul à « Déployé ».
+- `depot` : nom du dépôt GitHub, pour le bouton GitHub et la version. À
+  enlever si le dépôt n'existe pas encore.
+- Textes sans HTML, toujours en français et en anglais.
+
 ### Style de code
 
 Pas d'outil de formatage automatique -- reste cohérent avec le style
-déjà en place dans `index.html`/`theme.css` (une carte de projet =
-un bloc HTML complet, voir les cartes existantes comme modèle).
+déjà en place dans `index.html`/`theme.css`.
 
 ### Vérifier un changement
 
@@ -109,15 +131,15 @@ The classic open-source flow, nothing more:
    change, not just the *what*
 
 No need to discuss a small change beforehand -- but for anything more
-structural (e.g. driving the project cards from a config instead of
-hardcoded HTML, see the open Issues on that topic), opening an Issue
+structural, opening an Issue
 first to discuss it avoids coding in a direction that might not fit.
 
 ### Setting up for development
 
 No installation or build needed (plain HTML/CSS, no dependency, no
-`npm install`) -- open `index.html` in a browser, or serve the folder
-with a small local server:
+`npm install`) -- serve the folder with a small local server (if you open
+`index.html` directly, the browser refuses to read `projets.json` and the
+cards don't show):
 
 ```bash
 git clone https://github.com/MrFanghoDev/fletchapps.git
@@ -126,11 +148,33 @@ python3 -m http.server 8080
 # then open http://localhost:8080/ in a browser
 ```
 
+### Adding or editing a project card
+
+Everything is in `projets.json`, in display order. For a new project: one
+entry like this one, and its square drawing in `logos/<id>.svg`.
+
+```json
+{
+  "id": "fletchexemple",
+  "nom": "FletchExemple",
+  "statut": "plan",
+  "depot": "fletchexemple",
+  "description": { "fr": "...", "en": "..." },
+  "points": [{ "fr": "Prévu : ...", "en": "Planned: ..." }],
+  "bouton": { "url": "https://...", "fr": "Présentation", "en": "Overview" }
+}
+```
+
+- `statut`: `live` (Deployed), `dev` (In development) or `plan` (Planned).
+  A Release published on GitHub switches it to "Deployed" by itself.
+- `depot`: GitHub repository name, for the GitHub button and the version.
+  Leave it out if the repository doesn't exist yet.
+- Plain text only (no HTML), always in both French and English.
+
 ### Code style
 
 No automatic formatting tool -- stay consistent with the style already
-in `index.html`/`theme.css` (a project card = one complete HTML block,
-see existing cards as a template).
+in `index.html`/`theme.css`.
 
 ### Verifying a change
 

@@ -8,7 +8,7 @@ reste volontairement court : FletchApps est un projet simple.
 ## Contexte en une phrase
 
 FletchApps est le portail statique (une seule page, `index.html` +
-`theme.css`, aucune dépendance/build) qui présente et relie les projets
+`theme.css`, cartes décrites dans `projets.json`, aucune dépendance/build) qui présente et relie les projets
 Fletch : FletchScore, FletchTime, FletchLog, FletchGames et
 FletchStock.
 
@@ -22,8 +22,13 @@ FletchStock.
   des deux autres projets (`branding/` côté FletchScore,
   `docs/_static/logo.svg` et assets côté FletchTime) : vérifier plutôt
   que de supposer que c'est isolé à ce dépôt.
+- **Cartes de projet** (issue #7) : une entrée dans `projets.json` + un
+  dessin `logos/<id>.svg`, rien à toucher dans `index.html`. JSON plutôt
+  que YAML : le navigateur le lit sans bibliothèque. Sans `depot`, la carte
+  n'a ni bouton GitHub ni version (projet dont le dépôt n'existe pas).
 - Pas de suite de tests ni de CI pour l'instant -- vérifier un
-  changement en ouvrant réellement `index.html` (rendu, liens vers les
+  changement en servant le dossier (`python3 -m http.server` : ouvert en
+  `file://`, `projets.json` est bloqué par le navigateur) (rendu, liens vers les
   deux autres projets, focus clavier vu le `:focus-visible` déjà en
   place) plutôt que par relecture du HTML/CSS seule.
 
