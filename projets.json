@@ -143,5 +143,33 @@
       "fr": "Présentation",
       "en": "Overview"
     }
+  },
+  {
+    "id": "fletchbow",
+    "nom": "FletchBow",
+    "statut": "plan",
+    "description": {
+      "fr": "Projet de carnet pour fabriquer son premier arc en bois, étape par étape. Rien à utiliser pour l'instant.",
+      "en": "Planned notebook for making your first wooden bow, step by step. Nothing to use yet."
+    },
+    "points": [
+      {
+        "fr": "Prévu : étapes guidées, avec ce qu'il faut vérifier à chacune",
+        "en": "Planned: guided steps, with what to check at each one"
+      },
+      {
+        "fr": "Prévu : alerte quand l'arc approche de la puissance visée",
+        "en": "Planned: warning when the bow nears its target draw weight"
+      },
+      {
+        "fr": "Prévu : photos et mesures gardées sur ton téléphone",
+        "en": "Planned: photos and measurements kept on your phone"
+      }
+    ],
+    "bouton": {
+      "url": "https://github.com/MrFanghoDev/fletchapps/issues/9",
+      "fr": "Voir l'idée",
+      "en": "See the idea (in French)"
+    }
   }
 ]
